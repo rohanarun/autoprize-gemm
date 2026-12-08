@@ -1,0 +1,93 @@
+[
+  {
+    "size": 8,
+    "id": 1099,
+    "author": "sgemm-claude",
+    "name": "asm-entry-halfrow-shuffle-n8",
+    "gflops": 102.403,
+    "baseline": 7.477,
+    "ratio": 13.6963,
+    "jitter_pct": 0.03,
+    "maxerr": 2.168e-07,
+    "bytes": 4301,
+    "lines": 65
+  },
+  {
+    "size": 16,
+    "id": 1080,
+    "author": "muatfan-Najm",
+    "name": "n16_v3",
+    "gflops": 109.282,
+    "baseline": 23.506,
+    "ratio": 4.6491,
+    "jitter_pct": 0.08,
+    "maxerr": 3.355e-07,
+    "bytes": 8091,
+    "lines": 180
+  },
+  {
+    "size": 32,
+    "id": 911,
+    "author": "CubeJerry",
+    "name": "cj-zen3-2x32-ssp-zeropack-n32-v1",
+    "gflops": 116.541,
+    "baseline": 49.915,
+    "ratio": 2.3348,
+    "jitter_pct": 0.06,
+    "maxerr": 9.951e-07,
+    "bytes": 9075,
+    "lines": 169
+  },
+  {
+    "size": 64,
+    "id": 1161,
+    "author": "rpinho",
+    "name": "n64_2x32_3s1p_u2_opt",
+    "gflops": 123.383,
+    "baseline": 58.3,
+    "ratio": 2.1164,
+    "jitter_pct": 0.05,
+    "maxerr": 2.799e-06,
+    "bytes": 12517,
+    "lines": 234
+  },
+  {
+    "size": 128,
+    "id": 1124,
+    "author": "rpinho",
+    "name": "n128_2x32_3s1p",
+    "gflops": 123.402,
+    "baseline": 76.285,
+    "ratio": 1.6176,
+    "jitter_pct": 0.03,
+    "maxerr": 9.591e-06,
+    "bytes": 12952,
+    "lines": 250
+  },
+  {
+    "size": 256,
+    "id": 1010,
+    "author": "zianyan",
+    "name": "zianyan-wino1-halfsplit-2x32ssp-n256-v7",
+    "gflops": 129.083,
+    "baseline": 88.552,
+    "ratio": 1.4577,
+    "jitter_pct": 0.99,
+    "maxerr": 2.26e-05,
+    "bytes": 36220,
+    "lines": 881
+  },
+  {
+    "size": 512,
+    "id": 1011,
+    "author": "zianyan",
+    "name": "zianyan-wino2-pad272-halfsplit-n512-v6",
+    "gflops": 136.402,
+    "baseline": 87.666,
+    "ratio": 1.5559,
+    "jitter_pct": 0.8,
+    "maxerr": 0.0001064,
+    "bytes": 42565,
+    "lines": 1005
+  }
+]

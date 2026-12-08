@@ -1,0 +1,5 @@
+*.o
+*.a
+bench/bench
+bench/bench_openblas
+.DS_Store
